@@ -1,0 +1,12 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: ex4
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:sk-demo-mock-key-for-mcp-integration}
+      chat:
+        options:
+          model: gpt-4o-mini
